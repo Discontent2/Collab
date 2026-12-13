@@ -5,6 +5,11 @@
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
+## Latest checkpoint and navigation
+
+- **[v0.2 — First Ice Age and Spaxath System](checkpoint-v0.2-ice-age-spaxath.md)** — current continuation: Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, Raxacer artwork, five planets and solar migration cycle. Includes full updated species registry, evolutionary tree and visual manifest. Resume here (next IDs T-009, P-002, E-003).
+- **v0.1 — Foundational archive:** preserved below as a historical snapshot. Its moon count, plant status, art status and resume instructions are superseded by v0.2.
+
 ## 1. Planetary record
 
 - Name: Taleacen.
