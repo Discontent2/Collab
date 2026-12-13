@@ -46,6 +46,11 @@ Browse the **[Comic Submissions Index](submissions/comics/README.md)** for proje
 
 These are navigation links to intake materials. Indexing does **not** approve a submission or grant canon status.
 
+## Independent Worldbuilding Projects
+
+- **[Taleacen — Archer's ecosystem and evolution archive](submissions/taleacen/README.md)**: original speculative-evolution setting, Theracksen ancestry, Terror Squid concepts and species registry.
+- **[Taleacen v0.2 — First Ice Age and Spaxath System](submissions/taleacen/checkpoint-v0.2-ice-age-spaxath.md)**: Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, five planets, four-billion-year solar cycle, evolutionary tree and illustration manifest. Independent setting, not Meridian Prime canon.
+
 ## Promotion Chain
 
 ```text
