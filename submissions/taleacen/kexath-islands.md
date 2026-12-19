@@ -1,10 +1,10 @@
 # Kexath Islands — Floating jungles of Zexacerb
 
-**Checkpoint:** 2026-12-19 | v0.4  
+**Checkpoint:** 2026-12-19 | v0.5  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.4 checkpoint](checkpoint-v0.4-kexath-language.md)
+[Taleacen index](README.md) · [v0.5 checkpoint](checkpoint-v0.5-tribal-age.md)
 
 Archer's concept: floating islands covered in jungle over the Zexacerb desert, supported by air coming up from the ground. The region is named **Kexath Islands**. Two atlas illustrations have been created. Porous lightweight rock, underground vents, hanging roots, waterfalls, nutrient-carrying currents and mist are assistant-proposed environmental designs. The actual geological lift mechanism has not been scientifically quantified; this is speculative worldbuilding.
 
@@ -16,7 +16,12 @@ Archer's concept: floating islands covered in jungle over the Zexacerb desert, s
 
 **Confirmed food chain:** Vezadonithax → Daxezes → Beckathax. Potential decomposers of discarded fruit remains are still to be invented.
 
-The earlier suggested burrowing desert scavenger was never designed; T-022 is now assigned to Daxezes. Next animal ID T-024 and plant ID P-007 remain available.
+The earlier suggested burrowing desert scavenger was never designed; T-022 is now assigned to Daxezes. T-024 is now assigned to Thackesadon. Next animal ID T-025 and plant ID P-007 remain available.
+
+## Dawn of the Tribal Age
+
+- **T-024 [Thackesadon](thackesadon-civilization.md)**: first sapient species; direct descendant of Beckathax with the same external anatomy and inherited visual language. Establishes a primitive civilization in separate tribes.
+- **[Bixabaxe](bixabaxe-tribe.md)**: first named tribe; constructs villages around Vezadonithax tree trunks. Woven dwellings, raised platforms, rope/vine bridges and luminous fruit lanterns are illustrative proposals. No separate tribe or technology plan is approved yet.
 
 ## Illustration references
 
@@ -27,4 +32,6 @@ The earlier suggested burrowing desert scavenger was never designed; T-022 is no
 - `Daxezes, fruit-juice climber of Taleacen.png`
 - `Luminous Beckathax of the Kexath Islands.png`
 
-See [v0.4 illustration manifest](illustration-manifest-v0.4.md) and [v0.3 historical manifest](illustration-manifest-v0.3.md).
+- `Bixabaxe Village in Giant Vezadonithax Trees.png`
+
+See [v0.5 illustration manifest](illustration-manifest-v0.5.md), [v0.4 illustration manifest](illustration-manifest-v0.4.md) and [v0.3 historical manifest](illustration-manifest-v0.3.md).

@@ -1,13 +1,16 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Checkpoint:** 2026-12-12 | Version 0.1  
+**Latest checkpoint:** 2026-12-19 | Version 0.5  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.4 — Kexath canopy ecosystem and Beckathax language](checkpoint-v0.4-kexath-language.md)** — latest checkpoint (December 19, 2026, after v0.3). Covers T-001–T-023, P-001–P-006 and L-001–L-004, including Vezadonithax, Daxezes, Beckathax and its color-changing language. Next unused IDs: T-024, P-007 and L-005. Resume here.
+- **[v0.5 — Dawn of the Tribal Age](checkpoint-v0.5-tribal-age.md)** — latest checkpoint (December 19, 2026, after v0.4). T-024 Thackesadon, first sapient species; Bixabaxe, first named tribe. Covers T-001–T-024, P-001–P-006 and L-001–L-004. Next unused IDs T-025, P-007 and L-005. Resume here.
+  - [Thackesadon civilization and species record](thackesadon-civilization.md)
+  - [Bixabaxe tribe](bixabaxe-tribe.md)
+  - [v0.5 illustration manifest](illustration-manifest-v0.5.md)
   - [Beckathax language — confirmed and proposed design](beckathax-language.md)
   - [v0.4 illustration manifest](illustration-manifest-v0.4.md)
   - [Animal registry and evolutionary lineages](animal-registry.md)
@@ -17,10 +20,15 @@
   - [Zexacha lunar biosphere](zexacha-lunar-biosphere.md)
   - [Food webs and ecological relationships](food-webs.md)
   - [v0.3 illustration manifest and weekly artifact inventory](illustration-manifest-v0.3.md)
+- **[v0.4 — Kexath canopy ecosystem and Beckathax language](checkpoint-v0.4-kexath-language.md)** — historical checkpoint before confirmed sapience.
 - **[v0.3 — Great Thaw, Zexacha and Kexath Islands](checkpoint-v0.3-great-thaw-kexath.md)** — historical checkpoint before Kexath species were established (T-001–T-021, P-001–P-005, L-001–L-004).
 - **[v0.2 — First Ice Age and Spaxath System](checkpoint-v0.2-ice-age-spaxath.md)** — historical checkpoint, Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, Raxacer artwork, five planets and solar migration cycle.
 - **v0.1 — Foundational archive:** preserved below as a historical snapshot. Later checkpoints supersede its outdated statuses and resume instructions.
 - [Separate Archer's ideas creative archive](../archers-ideas/README.md) — original comics, creature art and collectibles; not part of Taleacen canon.
+
+## Historical foundation — v0.1 (December 12, 2026)
+
+The following numbered sections preserve the early design record; consult the latest checkpoint and specialized registries above for current canon.
 
 ## 1. Planetary record
 
@@ -117,7 +125,7 @@ Eight generated images exist in the originating conversation. Original filenames
 
 Visual continuity: illustrated speculative-evolution natural-history field guides with labeled anatomy, habitat scenes and a coherent prehistoric alien aesthetic. Illustrations are design references; text decisions take precedence over incidental generated labels.
 
-## 8. Resume here
+## 8. Historical v0.1 resume instructions (superseded)
 
 Continue with P-001, the unnamed pod plant. Ask Archer for its name and special traits; do not assume a final design. Next unused animal identifier: T-007. Next unused plant identifier after P-001: P-002. Outstanding optional art: Raxacer and the finalized pod plant. Keep user-confirmed decisions distinct from proposed details, update the registry and tree as new species evolve, and preserve all previous species rather than replacing them.
 

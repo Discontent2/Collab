@@ -1,10 +1,10 @@
 # Beckathax — The Language of Light
 
-**Checkpoint:** 2026-12-19 | v0.4  
+**Checkpoint:** 2026-12-19 | v0.5  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; suggestions and incidental artwork details remain provisional.
 
-[Taleacen index](README.md) · [v0.4 checkpoint](checkpoint-v0.4-kexath-language.md)
+[Taleacen index](README.md) · [v0.5 checkpoint](checkpoint-v0.5-tribal-age.md)
 
 ## Confirmed by Archer
 
@@ -48,7 +48,10 @@ These examples were illustrated in a chat-only visual demonstration; the sequenc
 - Regional dialects among isolated Kexath Islands.
 - Courtship and social expressions.
 - Increasingly complex combinations of colors, flashing patterns and rhythms; learned cultural transmission is possible but unconfirmed.
-- Greater intelligence and eventual sapience: the assistant posed this as a question and Archer has not selected an outcome. Do not label Beckathax sapient unless Archer confirms it.
+
+## Confirmed continuation in v0.5
+
+Archer confirmed the Beckathax lineage evolves sapience. The resulting species is [T-024 Thackesadon](thackesadon-civilization.md), retaining its ancestor's appearance and flank language. Thackesadon forms separate tribal settlements; the first named tribe is [Bixabaxe](bixabaxe-tribe.md). The original T-023 Beckathax is still the language-using ancestral species; its own sapience and specific vocabulary remain unconfirmed. Tribal dialects and the exact signal grammar remain proposed.
 
 ## Art and related references
 
