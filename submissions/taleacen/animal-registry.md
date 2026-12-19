@@ -1,12 +1,12 @@
 # Taleacen — Animal registry and evolutionary lineages
 
-**Checkpoint:** 2026-12-19 | v0.3  
+**Checkpoint:** 2026-12-19 | v0.4  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.3 checkpoint](checkpoint-v0.3-great-thaw-kexath.md)
+[Taleacen index](README.md) · [v0.4 checkpoint](checkpoint-v0.4-kexath-language.md)
 
-Earlier entries T-001–T-008 are recovered baseline; T-009–T-021 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
+Earlier entries T-001–T-008 are recovered baseline; T-009–T-023 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
 
 | ID | Name | Ancestor / lineage | Diet and core traits |
 |---|---|---|---|
@@ -31,20 +31,22 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-021 are the subs
 | T-019 | Juraxaze | Zevabix | Six swimming fins, six hooked legs, jaws and blood-sucking proboscis, protective exoskeleton; hunts Vezaraptor inside Nexazan. |
 | T-020 | Bexadac | Hackadac | Bipedal fruit eater with two grasping arms, crocodile-like snout, tusks and retained thick mucus coating; eats Nexazan fruit. |
 | T-021 | Heraxaze | Independent | Aerial predator of Bexadac; two legs, four air-filtering pockets for powered flight, six rigid outer mouth plates, two inner flexible tendrils, innermost circular opening lined with teeth. |
+| T-022 | Daxezes | Freezes | Kexath arboreal fruit-juice specialist; two legs and two grasping arms, prehensile tail, four crushing tusks and two deeper suction tubes; discards pulp/skin. Eats Vezadonithax fruit. |
+| T-023 | Beckathax | Raxacer | Kexath bipedal pack hunter; two clawed climbing arms, prehensile tail, crocodile-like jaws, color-changing bioluminescent markings on both sides used for language. Hunts Daxezes. |
 
 ### Evolutionary lineage map
 
 - Theracksen → Sea Glider → Sky Glider → Xazino (working ancestry).
 - Sea Glider → Freezes → Hackadac → Sekexaze and Bexadac.
-- Freezes → Ceraxach (working ancestry; explicitly not Sky Glider).
-- Theracksen → Kethrak → Raxacer → Glacirax and Xevasge.
+- Freezes → Ceraxach (working ancestry; explicitly not Sky Glider), and independently Freezes → Daxezes.
+- Theracksen → Kethrak → Raxacer → Glacirax, Xevasge and Beckathax.
 - Independent branch → Xezaxch → Sevezax.
 - Independent branch → Zevabix → Juraxaze.
 - Other independent branches → Vexazas, Rexadon, Vezaraptor, Heraxaze.
 - Terror Squid branch remains an earlier exploratory concept; exact intervening ancestry not decided.
 - P-002 Slime Moss → P-004 Cevazax.
 
-### Major biological innovations this week
+### Major biological innovations through v0.4
 
 - Symbiotic insulating Slime Moss evolving alongside native scavengers.
 - Convergent powered flight: Sevezax develops membranous wings independently of Sky Gliders; Heraxaze independently evolves air-filtering propulsion pockets.
@@ -52,5 +54,8 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-021 are the subs
 - Vezaraptor's transparent skin and luminous organs combine with biological water-jet propulsion.
 - Juraxaze transitions six wings into swimming fins and retains six hooked legs, paired jaws and proboscis.
 - Heraxaze's air-pocket propulsion and three nested feeding layers are Archer's original inventions.
+- Daxezes and Beckathax independently evolve prehensile tails for canopy life, another instance of convergent evolution.
+- Daxezes evolves four crushing tusks and two inner suction tubes to extract fruit juice.
+- Beckathax evolves color-changing flank markings and a pack visual language. See [Beckathax language](beckathax-language.md); specific vocabulary and sapience are unresolved.
 
 See the v0.3 checkpoint for [corrections and unresolved issues](checkpoint-v0.3-great-thaw-kexath.md#corrections-unresolved-issues-and-continuation). For earlier species descriptions see [v0.1](README.md#2-established-animal-registry) and [v0.2](checkpoint-v0.2-ice-age-spaxath.md).

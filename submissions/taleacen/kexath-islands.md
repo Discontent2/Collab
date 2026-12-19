@@ -1,18 +1,30 @@
 # Kexath Islands — Floating jungles of Zexacerb
 
-**Checkpoint:** 2026-12-19 | v0.3  
+**Checkpoint:** 2026-12-19 | v0.4  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.3 checkpoint](checkpoint-v0.3-great-thaw-kexath.md)
+[Taleacen index](README.md) · [v0.4 checkpoint](checkpoint-v0.4-kexath-language.md)
 
 Archer's concept: floating islands covered in jungle over the Zexacerb desert, supported by air coming up from the ground. The region is named **Kexath Islands**. Two atlas illustrations have been created. Porous lightweight rock, underground vents, hanging roots, waterfalls, nutrient-carrying currents and mist are assistant-proposed environmental designs. The actual geological lift mechanism has not been scientifically quantified; this is speculative worldbuilding.
 
-No island-specific species have yet been named. The assistant proposed beginning P-006, the first native Kexath plant; T-022, a burrowing desert scavenger, was also proposed before the island idea but not designed or approved.
+## Native canopy ecosystem
+
+- **P-006 Vezadonithax — Luminous Spore Tree**: independent plant lineage; long, thick trunk; glowing fruit; mature plants release spores into the air. Rising air currents spreading spores between islands, layered bark, multicolored fruit and porous reproductive structures are proposed details.
+- **T-022 Daxezes — Fruit-Juice Climber**: direct Freezes descendant. Arboreal herbivore with two legs, two grasping arms and a long prehensile tail. Four tusks crush the Vezadonithax fruit; two deeper tubes suck out the juice; the remaining pulp/skin is discarded. Large eyes and green-brown mottled skin are proposed. 
+- **T-023 Beckathax — Luminous Pack Hunter**: direct Raxacer descendant. Bipedal, two arms with powerful climbing claws, prehensile tail, crocodile-like jaws. Hunts Daxezes in packs and uses color-changing bioluminescent side markings to communicate in an invented visual language. See [Beckathax language](beckathax-language.md). Exact colors and patterns are proposals.
+
+**Confirmed food chain:** Vezadonithax → Daxezes → Beckathax. Potential decomposers of discarded fruit remains are still to be invented.
+
+The earlier suggested burrowing desert scavenger was never designed; T-022 is now assigned to Daxezes. Next animal ID T-024 and plant ID P-007 remain available.
 
 ## Illustration references
 
 - `Floating jungles over rust-red sands.png`
 - `Kexath Islands Above the Red Desert.png`
 
-See [illustration manifest](illustration-manifest-v0.3.md).
+- `Vezadonithax: Luminous spore tree.png`
+- `Daxezes, fruit-juice climber of Taleacen.png`
+- `Luminous Beckathax of the Kexath Islands.png`
+
+See [v0.4 illustration manifest](illustration-manifest-v0.4.md) and [v0.3 historical manifest](illustration-manifest-v0.3.md).

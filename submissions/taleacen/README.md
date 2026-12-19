@@ -7,14 +7,17 @@
 
 ## Latest checkpoint and navigation
 
-- **[v0.3 — Great Thaw, Zexacha and Kexath Islands](checkpoint-v0.3-great-thaw-kexath.md)** — latest checkpoint (December 19, 2026). Covers T-001–T-021, P-001–P-005, L-001–L-004, four named continents, food webs and floating jungles. Next unused IDs: T-022, P-006 and L-005. Resume here.
+- **[v0.4 — Kexath canopy ecosystem and Beckathax language](checkpoint-v0.4-kexath-language.md)** — latest checkpoint (December 19, 2026, after v0.3). Covers T-001–T-023, P-001–P-006 and L-001–L-004, including Vezadonithax, Daxezes, Beckathax and its color-changing language. Next unused IDs: T-024, P-007 and L-005. Resume here.
+  - [Beckathax language — confirmed and proposed design](beckathax-language.md)
+  - [v0.4 illustration manifest](illustration-manifest-v0.4.md)
   - [Animal registry and evolutionary lineages](animal-registry.md)
   - [Plant and decomposer registry](plant-registry.md)
   - [Planetary geography and climate](planetary-geography.md)
   - [Kexath Islands](kexath-islands.md)
   - [Zexacha lunar biosphere](zexacha-lunar-biosphere.md)
   - [Food webs and ecological relationships](food-webs.md)
-  - [Illustration manifest and weekly artifact inventory](illustration-manifest-v0.3.md)
+  - [v0.3 illustration manifest and weekly artifact inventory](illustration-manifest-v0.3.md)
+- **[v0.3 — Great Thaw, Zexacha and Kexath Islands](checkpoint-v0.3-great-thaw-kexath.md)** — historical checkpoint before Kexath species were established (T-001–T-021, P-001–P-005, L-001–L-004).
 - **[v0.2 — First Ice Age and Spaxath System](checkpoint-v0.2-ice-age-spaxath.md)** — historical checkpoint, Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, Raxacer artwork, five planets and solar migration cycle.
 - **v0.1 — Foundational archive:** preserved below as a historical snapshot. Later checkpoints supersede its outdated statuses and resume instructions.
 - [Separate Archer's ideas creative archive](../archers-ideas/README.md) — original comics, creature art and collectibles; not part of Taleacen canon.
