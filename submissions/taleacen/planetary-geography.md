@@ -1,0 +1,37 @@
+# Taleacen — Planetary geography and climate
+
+**Checkpoint:** 2026-12-19 | v0.3  
+**Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
+**Creative authority:** Archer; assistant proposals and illustration details remain provisional.
+
+[Taleacen index](README.md) · [v0.3 checkpoint](checkpoint-v0.3-great-thaw-kexath.md)
+
+## Pre-thaw setting and astronomy
+
+The previous checkpoint was dated December 12, 2026 Pacific time (commits dated December 13 UTC), just before this reporting window. It is included for continuity, not counted as new work this week.
+
+- Planet **Taleacen** originally had five moons and four main continents. Their animal lineages share the primitive **Theracksen** ancestor, which preceded the Terror Squids and continental separation.
+- Terror Squid land evolution, radically transformed Uvorax and speculative lineage-divergence plates were earlier concept work. Exact branches are not locked into the numbered Taleacen registry.
+- **E-001 Shattered Moon Event:** two moons collided and completely shattered; three intact moons and a planetary ring remained.
+- **E-002 First Ice Age:** collision dust blocked sunlight and cooled the planet. Cold-adapted animals developed.
+- **Spaxath:** purple star, same size and temperature as Earth's Sun in the fictional setting; five planets, Taleacen third. Taleacen visits and orbits our Sun once every four billion years, otherwise orbiting Spaxath. Exact transfer mechanism remains undefined.
+- Four additional planet names were delegated assistant designs: Veyruun, Nolcaris, Ormakh, Zerathune. They remain revisable.
+- Earlier plant P-001 Thornpod Mirestalk and animal T-008 Glacirax are delegated designs in v0.2, not newly user-named species. Their earlier recorded biology is preserved below.
+- **Important ancestry correction:** T-007 Hackadac is recorded in v0.2 as a Freezes descendant, while T-008 Glacirax descends from Raxacer. Do not use the mistaken later diagram showing Hackadac descended from Raxacer. Direct Hackadac ancestry of Sekexaze and Bexadac remains confirmed.
+
+Sources: [Collab Taleacen archive v0.1](https://github.com/Discontent2/Collab/blob/main/submissions/taleacen/README.md); [v0.2 First Ice Age and Spaxath](https://github.com/Discontent2/Collab/blob/main/submissions/taleacen/checkpoint-v0.2-ice-age-spaxath.md).
+
+## Great Thaw and four continents
+
+**Great Thaw:** Archer established that Taleacen moved closer to the Sun, melting the ice. Its four continents developed different climates and distinctive ecosystems. The term “Great Thaw” is a working description used in the conversation.
+
+| Continent | Current habitat / status |
+|---|---|
+| Cesaxaze | Rainforest, including luminous Berzexa trees and pools; actively developed. |
+| Zexacerb | Desert, with Nexazan plants, internal plant water-sac ecosystem, and Kexath floating jungles; actively developed. |
+| Gerzexa | Third continent, named by Archer. Grassland is the working climate from prior summary; detailed species not developed in the available record. |
+| Vexasex | Fourth continent, named by Archer. Wetlands is the working climate from prior summary; detailed species not developed in the available record. |
+
+All four names supersede incidental different labels on older Spaxath artwork. Exact continent shapes and climate boundaries are not established by text beyond the working visual map. No invented measurements or physical explanation of fictional star color or planetary travel is imposed.
+
+For the floating islands, see [Kexath Islands](kexath-islands.md). For the surviving moon with an identified biosphere, see [Zexacha](zexacha-lunar-biosphere.md).

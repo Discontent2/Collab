@@ -1,0 +1,9 @@
+# Archer's ideas — Independent creative archive
+
+**Status:** Personal creative work / independent worldbuilding, not Meridian Prime canon. This index does not merge fictional settings or establish any crossover as canon beyond what Archer established.
+
+- [Taleacen ecosystem and evolution archive](../taleacen/README.md) — original speculative evolution.
+- [Taleacen v0.3 seven-day checkpoint](../taleacen/checkpoint-v0.3-great-thaw-kexath.md) — December 13–19, 2026.
+- [Separate creative work: December 13–19, 2026](creative-work-2026-12-13-to-19.md) — Razor Claw, Burning Dragon, Crown Claw, Vorathar, Magmorath, Extinction Titans / Earth Collision, Zexavath, collectible concepts and standalone illustrations. Preserved from the report and verified file-name inventory; distinct from Taleacen.
+
+File names are preserved for recovery. Private Library URLs and image binaries are not in this public repo. Unverified narrative details are not inferred.

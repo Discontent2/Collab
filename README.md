@@ -49,7 +49,9 @@ These are navigation links to intake materials. Indexing does **not** approve a 
 ## Independent Worldbuilding Projects
 
 - **[Taleacen — Archer's ecosystem and evolution archive](submissions/taleacen/README.md)**: original speculative-evolution setting, Theracksen ancestry, Terror Squid concepts and species registry.
+- **[Taleacen v0.3 — Great Thaw, Zexacha and Kexath Islands](submissions/taleacen/checkpoint-v0.3-great-thaw-kexath.md)**: latest checkpoint; 21 terrestrial/planetary animal records, five plant/decomposer records, four lunar animal records; geography, evolutionary trees, food webs, illustrations and resume point.
 - **[Taleacen v0.2 — First Ice Age and Spaxath System](submissions/taleacen/checkpoint-v0.2-ice-age-spaxath.md)**: Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, five planets, four-billion-year solar cycle, evolutionary tree and illustration manifest. Independent setting, not Meridian Prime canon.
+- **[Archer's ideas — Separate creative archive](submissions/archers-ideas/README.md)**: independent comic, creature and toy concepts, with the December 13–19, 2026 inventory; not Meridian Prime or Taleacen canon.
 
 ## Promotion Chain
 

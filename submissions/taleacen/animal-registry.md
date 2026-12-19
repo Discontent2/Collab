@@ -1,0 +1,56 @@
+# Taleacen — Animal registry and evolutionary lineages
+
+**Checkpoint:** 2026-12-19 | v0.3  
+**Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
+**Creative authority:** Archer; assistant proposals and illustration details remain provisional.
+
+[Taleacen index](README.md) · [v0.3 checkpoint](checkpoint-v0.3-great-thaw-kexath.md)
+
+Earlier entries T-001–T-008 are recovered baseline; T-009–T-021 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
+
+| ID | Name | Ancestor / lineage | Diet and core traits |
+|---|---|---|---|
+| T-001 | Theracksen | Primitive common ancestor | Marine basal animal before Terror Squids; small soft animal details proposed. |
+| T-002 | Sea Glider | Theracksen | Plankton filter-feeder; limbless membrane glider. |
+| T-003 | Kethrak | Theracksen | Carnivorous, early proto-legs; four proto-legs in archived description. |
+| T-004 | Sky Glider | Sea Glider | Powered aerial carnivore; membranous flight. |
+| T-005 | Freezes | Sea Glider | Terrestrial omnivore; four legs in working record. |
+| T-006 | Raxacer | Kethrak | Bipedal running carnivore with arms; hunts Freezes. |
+| T-007 | Hackadac | **Freezes** | Ice Age form with thick insulating mucus, tusks, crocodile-like mouth; omnivorous, quadrupedal in archived record. |
+| T-008 | Glacirax | Raxacer | Delegated cold-adapted carnivore design; heat-trapping filament slime, strong legs/arms; hunts Hackadac in working archive. |
+| T-009 | Xezaxch | Independent | Four-legged scavenger; Parasaurolophus-like scent crest detects carcasses from far away; symbiotic P-002 Slime Moss keeps it warm. Final crest size slightly enlarged after reduction. |
+| T-010 | Ceraxach | Freezes branch in working summary | Arboreal Berzexa climber, grasping limbs; plant/fruit feeder in working food web. Sky Glider is its predator, not ancestor. |
+| T-011 | Xazino | Sky Glider branch in working summary | Flying carnivore with crocodile-like jaws and two clawed prey-grasping/stabbing limbs; hunts Ceraxach. |
+| T-012 | Zevabix | Independent | Insect-sized flying blood-feeder with six legs and six wings; lays eggs in small freshwater pools. |
+| T-013 | Vexazas | Independent in working summary | Fish-like body; crocodile-like mouth; hunts Zevabix larvae in pools. |
+| T-014 | Rexadon | Independent in working summary | Four spider-like legs, hooked tendrils instead of conventional mouth; hunts Vexazas from above pools. |
+| T-015 | Sekexaze | Hackadac | Four-legged fungivore; crocodile-like mouth and tusks; eats Cevazax. Thin mucus coating was a proposal, not a confirmed change. |
+| T-016 | Xevasge | Raxacer | Bipedal rainforest carnivore; crocodile-like jaws, four horns above eyes (two per eye); hunts Sekexaze. |
+| T-017 | Sevezax | Xezaxch | Powered flight with two membrane wings and two legs; scent crest, Slime Moss symbiosis; flying scavenger. |
+| T-018 | Vezaraptor | Independent | Fish-like body, transparent skin, glowing organs, jet propulsion; absorbs dissolved nutrients within Nexazan water sacs. |
+| T-019 | Juraxaze | Zevabix | Six swimming fins, six hooked legs, jaws and blood-sucking proboscis, protective exoskeleton; hunts Vezaraptor inside Nexazan. |
+| T-020 | Bexadac | Hackadac | Bipedal fruit eater with two grasping arms, crocodile-like snout, tusks and retained thick mucus coating; eats Nexazan fruit. |
+| T-021 | Heraxaze | Independent | Aerial predator of Bexadac; two legs, four air-filtering pockets for powered flight, six rigid outer mouth plates, two inner flexible tendrils, innermost circular opening lined with teeth. |
+
+### Evolutionary lineage map
+
+- Theracksen → Sea Glider → Sky Glider → Xazino (working ancestry).
+- Sea Glider → Freezes → Hackadac → Sekexaze and Bexadac.
+- Freezes → Ceraxach (working ancestry; explicitly not Sky Glider).
+- Theracksen → Kethrak → Raxacer → Glacirax and Xevasge.
+- Independent branch → Xezaxch → Sevezax.
+- Independent branch → Zevabix → Juraxaze.
+- Other independent branches → Vexazas, Rexadon, Vezaraptor, Heraxaze.
+- Terror Squid branch remains an earlier exploratory concept; exact intervening ancestry not decided.
+- P-002 Slime Moss → P-004 Cevazax.
+
+### Major biological innovations this week
+
+- Symbiotic insulating Slime Moss evolving alongside native scavengers.
+- Convergent powered flight: Sevezax develops membranous wings independently of Sky Gliders; Heraxaze independently evolves air-filtering propulsion pockets.
+- Desert plant water sacs support a miniature aquatic food web.
+- Vezaraptor's transparent skin and luminous organs combine with biological water-jet propulsion.
+- Juraxaze transitions six wings into swimming fins and retains six hooked legs, paired jaws and proboscis.
+- Heraxaze's air-pocket propulsion and three nested feeding layers are Archer's original inventions.
+
+See the v0.3 checkpoint for [corrections and unresolved issues](checkpoint-v0.3-great-thaw-kexath.md#corrections-unresolved-issues-and-continuation). For earlier species descriptions see [v0.1](README.md#2-established-animal-registry) and [v0.2](checkpoint-v0.2-ice-age-spaxath.md).
