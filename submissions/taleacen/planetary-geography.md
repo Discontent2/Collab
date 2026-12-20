@@ -1,10 +1,10 @@
 # Taleacen — Planetary geography and climate
 
-**Checkpoint:** 2026-12-20 | v0.6  
+**Checkpoint:** 2026-12-20 | v0.7  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
+[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
 
 ## Pre-thaw setting and astronomy
 
@@ -21,7 +21,7 @@ The previous checkpoint was dated December 12, 2026 Pacific time (commits dated 
 
 Sources: [Collab Taleacen archive v0.1](https://github.com/Discontent2/Collab/blob/main/submissions/taleacen/README.md); [v0.2 First Ice Age and Spaxath](https://github.com/Discontent2/Collab/blob/main/submissions/taleacen/checkpoint-v0.2-ice-age-spaxath.md).
 
-## Great Thaw and four continents
+## Great Thaw — original four continents
 
 **Great Thaw:** Archer established that Taleacen moved closer to the Sun, melting the ice. Its four continents developed different climates and distinctive ecosystems. The term “Great Thaw” is a working description used in the conversation.
 
@@ -32,10 +32,14 @@ Sources: [Collab Taleacen archive v0.1](https://github.com/Discontent2/Collab/bl
 | Gerzexa | Third continent, confirmed expansive grasslands with Cexazach and animal symbionts, plus the fallen Kexath island and Zaxasax settlement. |
 | Vexasex | Fourth continent, named by Archer. Wetlands is the working climate from prior summary; detailed species not developed in the available record. |
 
-All four names supersede incidental different labels on older Spaxath artwork. Exact continent shapes and climate boundaries are not established by text beyond the working visual map. No invented measurements or physical explanation of fictional star color or planetary travel is imposed.
+The original four names supersede incidental different labels on older Spaxath artwork. Exact continent shapes and climate boundaries are not established by text beyond the working visual map. No invented measurements or physical explanation of fictional star color or planetary travel is imposed.
 
 For the floating islands, see [Kexath Islands](kexath-islands.md). For the surviving moon with an identified biosphere, see [Zexacha](zexacha-lunar-biosphere.md).
 
 ## Fallen Island Event
 
 One Kexath floating island from Zexacerb crashes into Gerzexa; it carries Thackesadon of the Zaxasax tribe, who settle on the ground using its debris. See [event record](fallen-island-event.md) and [Gerzexa](gerzexa-grasslands.md). Exact cause, extent and chronology remain open.
+
+## Great Gerzexa Separation — five continents
+
+Over millions of years, tectonic plate movement separates Gerzexa into two landmasses; the fifth continent is named **Saxazeach**. The original four-continent configuration and maps are historical. Current continents: Cesaxaze (rainforest), Zexacerb (desert and Kexath), Gerzexa (grasslands), Vexasex (awaiting development; wetlands still a working suggestion), Saxazeach (dense forests of evolved Tendril Trees, T-029 Rexazeth). Zaxasax splits into a population on each of Gerzexa and Saxazeach. No new map or exact boundaries are established. See [Great Gerzexa Separation](great-gerzexa-separation.md) and [Saxazeach](saxazeach-forests.md).

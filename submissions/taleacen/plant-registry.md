@@ -1,10 +1,10 @@
 # Taleacen — Plant and decomposer registry
 
-**Checkpoint:** 2026-12-20 | v0.6  
+**Checkpoint:** 2026-12-20 | v0.7  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
+[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
 
 | ID | Name | Confirmed / working record |
 |---|---|---|
@@ -21,3 +21,5 @@ Cevazax's cap forms, colors and proposed spores/filaments, as well as Nexazan's 
 Vezadonithax's layered bark, color palette, porous spore-release organs and inter-island dispersal via rising air currents are proposed visual/ecological details. Confirmed reproduction is airborne spore release at maturity. See [Kexath canopy ecosystem](kexath-islands.md).
 
 See [Gerzexa grasslands](gerzexa-grasslands.md) and [Cexazach symbionts](cexazach-symbionts.md). T-025 and T-026 are animal lineage records, not plants, and distinct from P-002 Slime Moss.
+
+T-028 The Tendril Tree and T-029 Rexazeth are further animal-lineage symbionts with tree-like bodies. No separate P-series host species or new plant ID has been named for either; plant/decomposer registry remains P-001–P-007.

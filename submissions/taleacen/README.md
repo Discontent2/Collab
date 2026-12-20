@@ -1,17 +1,22 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Latest checkpoint:** 2026-12-20 | Version 0.6  
+**Latest checkpoint:** 2026-12-20 | Version 0.7  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.6 — Gerzexa and the Fallen Island](checkpoint-v0.6-gerzexa-fallen-island.md)** — latest checkpoint, December 20, 2026. Heraxaze riders, Cexazach, Living Slime, Tendril Plant, unnamed T-027 grazer and Zaxasax. T-001–T-027 (T-027 unnamed), P-001–P-007, L-001–L-004, two tribes. Resume here.
+- **[v0.7 — Saxazeach and the Carnivorous Forest](checkpoint-v0.7-saxazeach-rexazeth.md)** — latest checkpoint, December 20, 2026. Bexadon, Tendril Tree, Great Gerzexa Separation, Saxazeach, Zaxasax division and Rexazeth. T-001–T-029 (all named), P-001–P-007, L-001–L-004; five continents, two named tribes. Resume here.
+  - [Tendril Tree](t-028-tendril-tree.md)
+  - [Great Gerzexa Separation](great-gerzexa-separation.md)
+  - [Saxazeach forests](saxazeach-forests.md)
+  - [Rexazeth](t-029-rexazeth.md)
+  - [v0.7 illustration manifest](illustration-manifest-v0.7.md)
   - [Heraxaze riders](heraxaze-riders.md)
   - [Gerzexa grasslands](gerzexa-grasslands.md)
   - [Cexazach symbionts: Living Slime and Tendril Plant](cexazach-symbionts.md)
-  - [T-027 unnamed grazer](t-027-grassland-grazer.md)
+  - [T-027 Bexadon](t-027-grassland-grazer.md)
   - [Fallen Island Event](fallen-island-event.md)
   - [Zaxasax tribe](zaxasax-tribe.md)
   - [v0.6 illustration manifest](illustration-manifest-v0.6.md)
@@ -27,6 +32,7 @@
   - [Zexacha lunar biosphere](zexacha-lunar-biosphere.md)
   - [Food webs and ecological relationships](food-webs.md)
   - [v0.3 illustration manifest and weekly artifact inventory](illustration-manifest-v0.3.md)
+- **[v0.6 — Gerzexa and the Fallen Island](checkpoint-v0.6-gerzexa-fallen-island.md)** — historical checkpoint before Bexadon's name and continental separation.
 - **[v0.5 — Dawn of the Tribal Age](checkpoint-v0.5-tribal-age.md)** — historical checkpoint before domestication and Zaxasax.
 - **[v0.4 — Kexath canopy ecosystem and Beckathax language](checkpoint-v0.4-kexath-language.md)** — historical checkpoint before confirmed sapience.
 - **[v0.3 — Great Thaw, Zexacha and Kexath Islands](checkpoint-v0.3-great-thaw-kexath.md)** — historical checkpoint before Kexath species were established (T-001–T-021, P-001–P-005, L-001–L-004).

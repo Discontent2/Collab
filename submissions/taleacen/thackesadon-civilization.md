@@ -1,10 +1,10 @@
 # T-024 Thackesadon — Taleacen's first sapient species
 
-**Checkpoint:** 2026-12-20 | v0.6  
+**Checkpoint:** 2026-12-20 | v0.7  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
+[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
 
 ## Confirmed species record
 
@@ -20,9 +20,9 @@
 | Tail | Prehensile |
 | Mouth | Crocodile-like jaws |
 | Communication | Color-changing lateral bioluminescent markings, inherited visual language |
-| Habitat | Kexath Islands; Gerzexa after Fallen Island Event |
+| Habitat | Kexath Islands; Gerzexa after Fallen Island Event; Saxazeach after Gerzexa separation |
 | Social organization | Separate tribes, rather than unified civilization |
-| Named tribes | Bixabaxe (first), Zaxasax (second) |
+| Named tribes | Bixabaxe (first), Zaxasax (second; two geographic populations) |
 | Diet | Not newly specified; carnivorous ancestor Beckathax hunts Daxezes. Fruit shown in village art does not establish Thackesadon diet. |
 
 ## Evolutionary lineage
@@ -41,6 +41,10 @@ Possible cultural developments discussed: toolmaking, shelters, permanent settle
 
 - Bixabaxe raises Heraxaze from eggs, feeds them in mutualistic symbiosis, invents saddles and guides them with bioluminescent signals. See [Heraxaze riders](heraxaze-riders.md).
 - A separate inhabited Kexath island crashes on Gerzexa. Its tribe is named [Zaxasax](zaxasax-tribe.md) and builds a ground settlement from the debris. See [Fallen Island Event](fallen-island-event.md).
+
+## Confirmed v0.7
+
+Zaxasax divides into two populations when tectonics separate Gerzexa from Saxazeach. No new tribe or sapient species is named; culture and biology of the isolated populations remain open. See [Zaxasax](zaxasax-tribe.md) and [Great Gerzexa Separation](great-gerzexa-separation.md).
 
 ## Pending decisions
 

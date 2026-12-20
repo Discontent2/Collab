@@ -1,10 +1,10 @@
-# The Cexazach symbiont lineage — Living Slime and Tendril Plant
+# The Cexazach symbiont lineage — Living Slime, Tendril Plant, Tendril Tree and Rexazeth
 
-**Checkpoint:** 2026-12-20 | v0.6  
+**Checkpoint:** 2026-12-20 | v0.7  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
+[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
 
 ## T-025 — The Living Slime
 
@@ -16,8 +16,16 @@ Direct ancestor: T-025 Living Slime. Over millions of years, the slime grows out
 
 Potential sensory abilities, exact feeding/digestion mechanics, nutrient sharing, reproduction, circulation and exact prey are unspecified. No freely independent adult or severed tendrils are established. The artwork shows translucent purple hooked extensions emerging from the blades; those colors and details are illustrative.
 
+## T-028 — The Tendril Tree
+
+Descends from T-026; ten-foot tree-like integrated organism with crocodile-like jaws surrounded by toothed petals at the ends of flexible tendrils. Hunts any reachable animal it can catch. See [Tendril Tree](t-028-tendril-tree.md).
+
+## T-029 — Rexazeth
+
+Descends from T-028 on Saxazeach after the Gerzexa separation. Thirty feet tall; vine-like tendrils retain hybrid mouths, which glow and resemble flowers; vines entangle prey and sense vibrations. See [Rexazeth](t-029-rexazeth.md).
+
 ## Lineage and ecology
 
-T-018 Vezaraptor → T-025 The Living Slime → T-026 The Tendril Plant. The Cexazach association is a symbiotic relationship, not ancestry. Cexazach is eaten by the developing toxin-neutralizing [T-027 grazer](t-027-grassland-grazer.md). Digestive toxin resistance does not imply immunity to direct paralysis.
+T-018 Vezaraptor → T-025 The Living Slime → T-026 The Tendril Plant → T-028 The Tendril Tree → T-029 Rexazeth. The Cexazach association is a symbiotic relationship, not ancestry. Cexazach is eaten by the toxin-neutralizing [T-027 Bexadon](t-027-grassland-grazer.md). Digestive toxin resistance does not imply immunity to direct paralysis.
 
-Illustrations: `Taleacen’s glowing slime symbiont.png` and `The Tendril Plant of Gerzexa.png`.
+Illustrations: `Taleacen’s glowing slime symbiont.png`, `The Tendril Plant of Gerzexa.png`, `Tendril Tree of Gerzexa.png` and `Saxazeach's Luminous Vine Predator.png`. No separate new plant-host ID has been established.
