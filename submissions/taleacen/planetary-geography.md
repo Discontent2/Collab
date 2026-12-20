@@ -1,10 +1,10 @@
 # Taleacen — Planetary geography and climate
 
-**Checkpoint:** 2026-12-19 | v0.3  
+**Checkpoint:** 2026-12-20 | v0.6  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.3 checkpoint](checkpoint-v0.3-great-thaw-kexath.md)
+[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
 
 ## Pre-thaw setting and astronomy
 
@@ -29,9 +29,13 @@ Sources: [Collab Taleacen archive v0.1](https://github.com/Discontent2/Collab/bl
 |---|---|
 | Cesaxaze | Rainforest, including luminous Berzexa trees and pools; actively developed. |
 | Zexacerb | Desert, with Nexazan plants, internal plant water-sac ecosystem, and Kexath floating jungles; actively developed. |
-| Gerzexa | Third continent, named by Archer. Grassland is the working climate from prior summary; detailed species not developed in the available record. |
+| Gerzexa | Third continent, confirmed expansive grasslands with Cexazach and animal symbionts, plus the fallen Kexath island and Zaxasax settlement. |
 | Vexasex | Fourth continent, named by Archer. Wetlands is the working climate from prior summary; detailed species not developed in the available record. |
 
 All four names supersede incidental different labels on older Spaxath artwork. Exact continent shapes and climate boundaries are not established by text beyond the working visual map. No invented measurements or physical explanation of fictional star color or planetary travel is imposed.
 
 For the floating islands, see [Kexath Islands](kexath-islands.md). For the surviving moon with an identified biosphere, see [Zexacha](zexacha-lunar-biosphere.md).
+
+## Fallen Island Event
+
+One Kexath floating island from Zexacerb crashes into Gerzexa; it carries Thackesadon of the Zaxasax tribe, who settle on the ground using its debris. See [event record](fallen-island-event.md) and [Gerzexa](gerzexa-grasslands.md). Exact cause, extent and chronology remain open.

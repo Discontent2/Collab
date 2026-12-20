@@ -1,10 +1,10 @@
 # T-024 Thackesadon — Taleacen's first sapient species
 
-**Checkpoint:** 2026-12-19 | v0.5  
+**Checkpoint:** 2026-12-20 | v0.6  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.5 checkpoint](checkpoint-v0.5-tribal-age.md)
+[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
 
 ## Confirmed species record
 
@@ -20,9 +20,9 @@
 | Tail | Prehensile |
 | Mouth | Crocodile-like jaws |
 | Communication | Color-changing lateral bioluminescent markings, inherited visual language |
-| Habitat | Kexath Islands |
+| Habitat | Kexath Islands; Gerzexa after Fallen Island Event |
 | Social organization | Separate tribes, rather than unified civilization |
-| First named tribe | Bixabaxe |
+| Named tribes | Bixabaxe (first), Zaxasax (second) |
 | Diet | Not newly specified; carnivorous ancestor Beckathax hunts Daxezes. Fruit shown in village art does not establish Thackesadon diet. |
 
 ## Evolutionary lineage
@@ -35,8 +35,13 @@ The user confirmed evolution to sapience but directed that its external body rem
 
 Archer confirmed the beginning of a primitive tree-dwelling civilization, organized into separate tribes on Kexath. The first tribe lives around the trunks of Vezadonithax; see [Bixabaxe](bixabaxe-tribe.md).
 
-Possible cultural developments discussed: toolmaking, shelters, permanent settlements, shared knowledge, construction, agriculture, domestication, individual tribal dialects, symbols, cultural traditions, trade and territorial competition. None of these exact institutions or technologies is locked in by the confirmation of tribal settlements alone. The earlier proposed meanings and grammar of the color language remain open; see [Beckathax language](beckathax-language.md).
+Possible cultural developments discussed: toolmaking, shelters, permanent settlements, shared knowledge, construction, agriculture, domestication, individual tribal dialects, symbols, cultural traditions, trade and territorial competition. Specific technologies and customs remain open except the confirmed developments below. The earlier proposed meanings and grammar of the color language remain open; see [Beckathax language](beckathax-language.md).
+
+## Confirmed developments in v0.6
+
+- Bixabaxe raises Heraxaze from eggs, feeds them in mutualistic symbiosis, invents saddles and guides them with bioluminescent signals. See [Heraxaze riders](heraxaze-riders.md).
+- A separate inhabited Kexath island crashes on Gerzexa. Its tribe is named [Zaxasax](zaxasax-tribe.md) and builds a ground settlement from the debris. See [Fallen Island Event](fallen-island-event.md).
 
 ## Pending decisions
 
-Whether to start developing Bixabaxe tools for hunting, construction and farming or establish a second tribe. No decision yet about tools, diet changes, agriculture, governance or inter-island relations.
+Exact tools besides saddles, diet, agriculture, tribal dialects, governance, intertribal relations and Zaxasax domestication remain open.

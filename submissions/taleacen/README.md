@@ -1,13 +1,20 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Latest checkpoint:** 2026-12-19 | Version 0.5  
+**Latest checkpoint:** 2026-12-20 | Version 0.6  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.5 — Dawn of the Tribal Age](checkpoint-v0.5-tribal-age.md)** — latest checkpoint (December 19, 2026, after v0.4). T-024 Thackesadon, first sapient species; Bixabaxe, first named tribe. Covers T-001–T-024, P-001–P-006 and L-001–L-004. Next unused IDs T-025, P-007 and L-005. Resume here.
+- **[v0.6 — Gerzexa and the Fallen Island](checkpoint-v0.6-gerzexa-fallen-island.md)** — latest checkpoint, December 20, 2026. Heraxaze riders, Cexazach, Living Slime, Tendril Plant, unnamed T-027 grazer and Zaxasax. T-001–T-027 (T-027 unnamed), P-001–P-007, L-001–L-004, two tribes. Resume here.
+  - [Heraxaze riders](heraxaze-riders.md)
+  - [Gerzexa grasslands](gerzexa-grasslands.md)
+  - [Cexazach symbionts: Living Slime and Tendril Plant](cexazach-symbionts.md)
+  - [T-027 unnamed grazer](t-027-grassland-grazer.md)
+  - [Fallen Island Event](fallen-island-event.md)
+  - [Zaxasax tribe](zaxasax-tribe.md)
+  - [v0.6 illustration manifest](illustration-manifest-v0.6.md)
   - [Thackesadon civilization and species record](thackesadon-civilization.md)
   - [Bixabaxe tribe](bixabaxe-tribe.md)
   - [v0.5 illustration manifest](illustration-manifest-v0.5.md)
@@ -20,6 +27,7 @@
   - [Zexacha lunar biosphere](zexacha-lunar-biosphere.md)
   - [Food webs and ecological relationships](food-webs.md)
   - [v0.3 illustration manifest and weekly artifact inventory](illustration-manifest-v0.3.md)
+- **[v0.5 — Dawn of the Tribal Age](checkpoint-v0.5-tribal-age.md)** — historical checkpoint before domestication and Zaxasax.
 - **[v0.4 — Kexath canopy ecosystem and Beckathax language](checkpoint-v0.4-kexath-language.md)** — historical checkpoint before confirmed sapience.
 - **[v0.3 — Great Thaw, Zexacha and Kexath Islands](checkpoint-v0.3-great-thaw-kexath.md)** — historical checkpoint before Kexath species were established (T-001–T-021, P-001–P-005, L-001–L-004).
 - **[v0.2 — First Ice Age and Spaxath System](checkpoint-v0.2-ice-age-spaxath.md)** — historical checkpoint, Shattered Moon Event, Hackadac, Glacirax, Thornpod Mirestalk, Raxacer artwork, five planets and solar migration cycle.

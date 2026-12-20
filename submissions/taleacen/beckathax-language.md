@@ -1,10 +1,10 @@
 # Beckathax — The Language of Light
 
-**Checkpoint:** 2026-12-19 | v0.5  
+**Checkpoint:** 2026-12-20 | v0.6  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; suggestions and incidental artwork details remain provisional.
 
-[Taleacen index](README.md) · [v0.5 checkpoint](checkpoint-v0.5-tribal-age.md)
+[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
 
 ## Confirmed by Archer
 
@@ -52,6 +52,10 @@ These examples were illustrated in a chat-only visual demonstration; the sequenc
 ## Confirmed continuation in v0.5
 
 Archer confirmed the Beckathax lineage evolves sapience. The resulting species is [T-024 Thackesadon](thackesadon-civilization.md), retaining its ancestor's appearance and flank language. Thackesadon forms separate tribal settlements; the first named tribe is [Bixabaxe](bixabaxe-tribe.md). The original T-023 Beckathax is still the language-using ancestral species; its own sapience and specific vocabulary remain unconfirmed. Tribal dialects and the exact signal grammar remain proposed.
+
+## v0.6 — Interspecies flight communication
+
+Bixabaxe Thackesadon use their bioluminescent markings to guide trained Heraxaze. Exact command colors are proposals, distinct from the earlier draft pack vocabulary; see [Heraxaze riders](heraxaze-riders.md). Zaxasax inherits Thackesadon communication, but its dialect is not yet defined.
 
 ## Art and related references
 

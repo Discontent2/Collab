@@ -1,12 +1,12 @@
 # Taleacen — Animal registry and evolutionary lineages
 
-**Checkpoint:** 2026-12-19 | v0.5  
+**Checkpoint:** 2026-12-20 | v0.6  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.5 checkpoint](checkpoint-v0.5-tribal-age.md)
+[Taleacen index](README.md) · [v0.6 checkpoint](checkpoint-v0.6-gerzexa-fallen-island.md)
 
-Earlier entries T-001–T-008 are recovered baseline; T-009–T-024 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
+Earlier entries T-001–T-008 are recovered baseline; T-009–T-027 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
 
 | ID | Name | Ancestor / lineage | Diet and core traits |
 |---|---|---|---|
@@ -33,21 +33,25 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-024 are the subs
 | T-021 | Heraxaze | Independent | Aerial predator of Bexadac; two legs, four air-filtering pockets for powered flight, six rigid outer mouth plates, two inner flexible tendrils, innermost circular opening lined with teeth. |
 | T-022 | Daxezes | Freezes | Kexath arboreal fruit-juice specialist; two legs and two grasping arms, prehensile tail, four crushing tusks and two deeper suction tubes; discards pulp/skin. Eats Vezadonithax fruit. |
 | T-023 | Beckathax | Raxacer | Kexath bipedal pack hunter; two clawed climbing arms, prehensile tail, crocodile-like jaws, color-changing bioluminescent markings on both sides used for language. Hunts Daxezes. |
-| T-024 | Thackesadon | Beckathax | Taleacen's first sapient species; retains bipedal appearance, two clawed arms, prehensile tail, crocodile-like jaws and color-changing flank language. Begins primitive tribal civilization on Kexath; first named tribe Bixabaxe. Diet not newly specified. |
+| T-024 | Thackesadon | Beckathax | Taleacen's first sapient species; retains bipedal appearance, two clawed arms, prehensile tail, crocodile-like jaws and color-changing flank language. Begins primitive tribal civilization on Kexath; two named tribes Bixabaxe and Zaxasax; saddle riding of Heraxaze and bioluminescent flight guidance confirmed. Diet not newly specified. |
+| T-025 | The Living Slime | Vezaraptor | Gerzexa, slime-like animal inside Cexazach water-filled blades; integrates into plant tissue over millions of years, produces defensive toxin against grazers. |
+| T-026 | The Tendril Plant | The Living Slime | Plant-anchored carnivore; long flexible external hooked tendrils capture small prey using ancestral paralyzing toxin. |
+| T-027 | Unnamed grassland grazer (in development) | Hackadac | Bipedal, grasping arms, retained crocodile-like snout and tusks, eats Cexazach; specialized digestive organs neutralize ingested toxins. Name pending. |
 
 ### Evolutionary lineage map
 
 - Theracksen → Sea Glider → Sky Glider → Xazino (working ancestry).
-- Sea Glider → Freezes → Hackadac → Sekexaze and Bexadac.
+- Sea Glider → Freezes → Hackadac → Sekexaze, Bexadac and T-027 (unnamed grazer).
 - Freezes → Ceraxach (working ancestry; explicitly not Sky Glider), and independently Freezes → Daxezes.
 - Theracksen → Kethrak → Raxacer → Glacirax, Xevasge and Beckathax; Beckathax → Thackesadon.
 - Independent branch → Xezaxch → Sevezax.
 - Independent branch → Zevabix → Juraxaze.
 - Other independent branches → Vexazas, Rexadon, Vezaraptor, Heraxaze.
+- Vezaraptor → The Living Slime → The Tendril Plant.
 - Terror Squid branch remains an earlier exploratory concept; exact intervening ancestry not decided.
 - P-002 Slime Moss → P-004 Cevazax.
 
-### Major biological innovations through v0.5
+### Major biological innovations through v0.6
 
 - Symbiotic insulating Slime Moss evolving alongside native scavengers.
 - Convergent powered flight: Sevezax develops membranous wings independently of Sky Gliders; Heraxaze independently evolves air-filtering propulsion pockets.
@@ -58,5 +62,7 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-024 are the subs
 - Daxezes and Beckathax independently evolve prehensile tails for canopy life, another instance of convergent evolution.
 - Daxezes evolves four crushing tusks and two inner suction tubes to extract fruit juice.
 - Beckathax evolves color-changing flank markings and a pack visual language. See [Beckathax language](beckathax-language.md); specific vocabulary remains unresolved. Beckathax subsequently gives rise to the confirmed first sapient species, [Thackesadon](thackesadon-civilization.md).
+
+- Cexazach and the Living Slime lineage form an integrated animal–plant symbiosis; T-026 extends predatory tendrils beyond the host. T-027 evolves toxin-neutralizing digestion. See [Gerzexa](gerzexa-grasslands.md).
 
 See the v0.3 checkpoint for [corrections and unresolved issues](checkpoint-v0.3-great-thaw-kexath.md#corrections-unresolved-issues-and-continuation). For earlier species descriptions see [v0.1](README.md#2-established-animal-registry) and [v0.2](checkpoint-v0.2-ice-age-spaxath.md).
