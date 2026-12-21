@@ -23,3 +23,7 @@ Evolution: Cavatherm → Zexereth; Cavatherm → Sezather → Xeckaze. Exact dat
 - `Cavatherm: First Life of Zexacha.png`
 - `Zexacha Lunar Species Registry.png`
 - `Xeckaze: Lunar Shoreline Grazer.png`
+
+## v0.8 cultural association (not biological canon)
+
+In the fictional religion of the Saxazeach Zaxasax, [Defaxath](defaxath.md) represents Zexacha and is believed to create living organisms. This does not revise the established asteroid-delivered origin of lunar microscopic life, and the deity is not an L-series species. See [Eye of the Night](eye-of-the-night.md).

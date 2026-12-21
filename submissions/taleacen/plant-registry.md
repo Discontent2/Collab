@@ -1,10 +1,10 @@
 # Taleacen — Plant and decomposer registry
 
-**Checkpoint:** 2026-12-20 | v0.7  
+**Checkpoint:** 2026-12-21 | v0.8  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
+[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
 
 | ID | Name | Confirmed / working record |
 |---|---|---|
@@ -15,6 +15,7 @@
 | P-005 | Nexazan | Spined desert plant; internal stem water sacs, glowing seed pods/fruit, primary producer and host to Vezaraptor and Juraxaze. |
 | P-006 | Vezadonithax | Independent plant lineage, tall thick trunk, glowing fruit, mature tree releases airborne spores. Native to the Kexath Islands. |
 | P-007 | Cexazach | Gerzexa luminous spore grass; tall thin bioluminescent hollow water-storing blades, releases glowing spores into wind; host to Living Slime and Tendril Plant. Ancestry unspecified. |
+| P-008 | Fexach | Enormous Vexasex swamp tree, long submerged roots that form underwater habitats, luminous trunk growths and glowing airborne spores; lineage unspecified. See [full record](p-008-fexach.md). |
 
 Cevazax's cap forms, colors and proposed spores/filaments, as well as Nexazan's skin colors and sac shapes, are illustrative or proposed. Exact physiology and reproduction beyond what Archer specified remain open.
 
@@ -22,4 +23,4 @@ Vezadonithax's layered bark, color palette, porous spore-release organs and inte
 
 See [Gerzexa grasslands](gerzexa-grasslands.md) and [Cexazach symbionts](cexazach-symbionts.md). T-025 and T-026 are animal lineage records, not plants, and distinct from P-002 Slime Moss.
 
-T-028 The Tendril Tree and T-029 Rexazeth are further animal-lineage symbionts with tree-like bodies. No separate P-series host species or new plant ID has been named for either; plant/decomposer registry remains P-001–P-007.
+T-028 The Tendril Tree and T-029 Rexazeth are further animal-lineage symbionts with tree-like bodies. No separate P-series host species or new plant ID has been named for either; plant/decomposer registry now spans P-001–P-008, with P-008 Fexach added separately in v0.8.

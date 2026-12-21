@@ -1,10 +1,10 @@
 # Taleacen — Food webs and ecological relationships
 
-**Checkpoint:** 2026-12-20 | v0.7  
+**Checkpoint:** 2026-12-21 | v0.8  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
+[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
 
 Arrows mean food/resource → consumer, not ancestry.
 
@@ -25,6 +25,8 @@ Arrows mean food/resource → consumer, not ancestry.
 **Gerzexa additional predator:** animals within reach → T-028 The Tendril Tree, opportunistic; specific prey species (including Bexadon) are unconfirmed.
 
 **Saxazeach:** animals within reach → Rexazeth (T-029); luminous mouths attract, vines entangle, flower camouflage and vibration sensing aid hunting. No particular native prey or Thackesadon predation confirmed. Post-separation food web remains to be developed.
+
+**Vexasex:** decaying organic matter → [T-030 Aexazenaraptor](t-030-aexazenaraptor.md). [P-008 Fexach](p-008-fexach.md) submerged roots provide habitat; tree debris is a plausible organic-matter source, not an exclusive confirmed diet. No new predator or other specific food-web link is assigned. See [Vexasex](vexasex-wetlands.md).
 
 **Bixabaxe:** Thackesadon feeds and raises Heraxaze from eggs in exchange for riding; type of food supplied and further uses are not specified. Zaxasax's diet and new Fallen Island food web remain undefined.
 

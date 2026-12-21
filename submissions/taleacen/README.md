@@ -1,13 +1,22 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Latest checkpoint:** 2026-12-20 | Version 0.7  
+**Latest checkpoint:** 2026-12-21 | Version 0.8  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.7 — Saxazeach and the Carnivorous Forest](checkpoint-v0.7-saxazeach-rexazeth.md)** — latest checkpoint, December 20, 2026. Bexadon, Tendril Tree, Great Gerzexa Separation, Saxazeach, Zaxasax division and Rexazeth. T-001–T-029 (all named), P-001–P-007, L-001–L-004; five continents, two named tribes. Resume here.
+- **[v0.8 — Eye of the Night and Vexasex](checkpoint-v0.8-eye-of-night-vexasex.md)** — latest checkpoint, December 21, 2026. Zaxasax mythology, Xexanatine, Defaxath, Vexasex, Fexach (P-008) and Aexazenaraptor (T-030). T-001–T-030 (all named), P-001–P-008, L-001–L-004; five continents, two named tribes; one designed lunar deity of three. Resume with T-031.
+  - [Eye of the Night — Zaxasax religion and realm](eye-of-the-night.md)
+  - [Xexanatine and spherical temple architecture](xexanatine-temples.md)
+  - [Defaxath — Lunar Deity 001](defaxath.md)
+  - [Vexasex — flooded continent](vexasex-wetlands.md)
+  - [P-008 Fexach](p-008-fexach.md)
+  - [T-030 Aexazenaraptor](t-030-aexazenaraptor.md)
+  - [v0.8 illustration manifest](illustration-manifest-v0.8.md)
+  - [Current animal registry](animal-registry.md) · [Plant registry](plant-registry.md) · [Food webs](food-webs.md) · [Planetary geography](planetary-geography.md) · [Zaxasax tribe](zaxasax-tribe.md)
+- **[v0.7 — Saxazeach and the Carnivorous Forest](checkpoint-v0.7-saxazeach-rexazeth.md)** — historical checkpoint, December 20, 2026. Bexadon, Tendril Tree, Great Gerzexa Separation, Saxazeach, Zaxasax division and Rexazeth.
   - [Tendril Tree](t-028-tendril-tree.md)
   - [Great Gerzexa Separation](great-gerzexa-separation.md)
   - [Saxazeach forests](saxazeach-forests.md)

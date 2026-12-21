@@ -1,12 +1,12 @@
 # Taleacen — Animal registry and evolutionary lineages
 
-**Checkpoint:** 2026-12-20 | v0.7  
+**Checkpoint:** 2026-12-21 | v0.8  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
+[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
 
-Earlier entries T-001–T-008 are recovered baseline; T-009–T-029 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
+Earlier entries T-001–T-008 are recovered baseline; T-009–T-030 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
 
 | ID | Name | Ancestor / lineage | Diet and core traits |
 |---|---|---|---|
@@ -39,6 +39,7 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-029 are the subs
 | T-027 | Bexadon | Hackadac | Bipedal, grasping arms, retained crocodile-like snout and tusks, eats Cexazach; specialized digestive organs neutralize ingested toxins. |
 | T-028 | The Tendril Tree | The Tendril Plant | Gerzexa, 10-ft integrated plant–animal tree, long tendrils tipped with crocodile-like jaws and toothed petals; hunts any animal within reach it can capture. |
 | T-029 | Rexazeth | The Tendril Tree | Saxazeach forest-forming 30-ft tree symbiont; hanging vine-like tendrils retain hybrid jaws and petals; luminous prey attraction, flower camouflage, entanglement and vibration sensitivity. |
+| T-030 | Aexazenaraptor | Vezaraptor | Vexasex, one-foot armored aquatic detritivore; translucent plates, glowing organs, four fins and multidirectional jet propulsion; two suction tubes with four hooked tendrils and a circular inner opening per tube. See [full record](t-030-aexazenaraptor.md). |
 
 ### Evolutionary lineage map
 
@@ -50,10 +51,11 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-029 are the subs
 - Independent branch → Zevabix → Juraxaze.
 - Other independent branches → Vexazas, Rexadon, Vezaraptor, Heraxaze.
 - Vezaraptor → The Living Slime → The Tendril Plant → The Tendril Tree → Rexazeth.
+- Vezaraptor → Aexazenaraptor (separate aquatic detritivore branch).
 - Terror Squid branch remains an earlier exploratory concept; exact intervening ancestry not decided.
 - P-002 Slime Moss → P-004 Cevazax.
 
-### Major biological innovations through v0.7
+### Major biological innovations through v0.8
 
 - Symbiotic insulating Slime Moss evolving alongside native scavengers.
 - Convergent powered flight: Sevezax develops membranous wings independently of Sky Gliders; Heraxaze independently evolves air-filtering propulsion pockets.
@@ -66,6 +68,8 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-029 are the subs
 - Beckathax evolves color-changing flank markings and a pack visual language. See [Beckathax language](beckathax-language.md); specific vocabulary remains unresolved. Beckathax subsequently gives rise to the confirmed first sapient species, [Thackesadon](thackesadon-civilization.md).
 
 - Cexazach and the Living Slime lineage form an integrated animal–plant symbiosis; T-026 extends predatory tendrils beyond the host. Bexadon evolves toxin-neutralizing digestion. T-028 evolves into a tree-like 10-ft predator; T-029 evolves into a 30-ft vine-bearing forest organism on Saxazeach. See [Gerzexa](gerzexa-grasslands.md).
+
+- Aexazenaraptor evolves translucent armor, four fins, multiple directional water-jet openings, and Archer's original twin suction tube feeding apparatus with exactly four hooked tendrils in each tube, adapted to processing decaying organic matter in Vexasex.
 
 See [Tendril Tree](t-028-tendril-tree.md), [Rexazeth](t-029-rexazeth.md) and [Saxazeach](saxazeach-forests.md).
 
