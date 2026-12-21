@@ -1,13 +1,21 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Latest checkpoint:** 2026-12-21 | Version 0.8  
+**Latest checkpoint:** 2026-12-21 | Version 0.9  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.8 — Eye of the Night and Vexasex](checkpoint-v0.8-eye-of-night-vexasex.md)** — latest checkpoint, December 21, 2026. Zaxasax mythology, Xexanatine, Defaxath, Vexasex, Fexach (P-008) and Aexazenaraptor (T-030). T-001–T-030 (all named), P-001–P-008, L-001–L-004; five continents, two named tribes; one designed lunar deity of three. Resume with T-031.
+- **[v0.9 — The Age of Jurazaxith](checkpoint-v0.9-jurazaxith-nexazenak.md)** — latest checkpoint, December 21, 2026. T-031 Beckazax, T-032 Xecadon, T-033 Nexadonaraptor, the supercontinent Jurazaxith and its first merged biome Nexazenak. T-001–T-033 (all named), P-001–P-008, L-001–L-004; one supercontinent comprising five former continents, two named tribes, one designed lunar deity. Resume exploring the merged biomes.
+  - [T-031 Beckazax](t-031-beckazax.md)
+  - [T-032 Xecadon](t-032-xecadon.md)
+  - [T-033 Nexadonaraptor](t-033-nexadonaraptor.md)
+  - [Jurazaxith — supercontinent](jurazaxith-supercontinent.md)
+  - [Nexazenak — connected jungles and tree symbiosis](nexazenak-biome.md)
+  - [v0.9 illustration manifest](illustration-manifest-v0.9.md)
+  - [Animal registry](animal-registry.md) · [Plant registry](plant-registry.md) · [Food webs](food-webs.md) · [Planetary geography](planetary-geography.md)
+- **[v0.8 — Eye of the Night and Vexasex](checkpoint-v0.8-eye-of-night-vexasex.md)** — historical checkpoint, December 21, 2026. Zaxasax mythology, Xexanatine, Defaxath, Vexasex, Fexach (P-008) and Aexazenaraptor (T-030). T-001–T-030 (all named), P-001–P-008, L-001–L-004; five continents, two named tribes; one designed lunar deity of three. This predates the three new Vexasex species and continental reunion.
   - [Eye of the Night — Zaxasax religion and realm](eye-of-the-night.md)
   - [Xexanatine and spherical temple architecture](xexanatine-temples.md)
   - [Defaxath — Lunar Deity 001](defaxath.md)

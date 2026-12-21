@@ -1,10 +1,10 @@
 # Taleacen — Planetary geography and climate
 
-**Checkpoint:** 2026-12-21 | v0.8  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
 ## Pre-thaw setting and astronomy
 
@@ -25,7 +25,7 @@ Sources: [Collab Taleacen archive v0.1](https://github.com/Discontent2/Collab/bl
 
 **Great Thaw:** Archer established that Taleacen moved closer to the Sun, melting the ice. Its four continents developed different climates and distinctive ecosystems. The term “Great Thaw” is a working description used in the conversation.
 
-| Continent | Current habitat / status |
+| Continent | Historical habitat / status before reunion |
 |---|---|
 | Cesaxaze | Rainforest, including luminous Berzexa trees and pools; actively developed. |
 | Zexacerb | Desert, with Nexazan plants, internal plant water-sac ecosystem, and Kexath floating jungles; actively developed. |
@@ -42,8 +42,12 @@ One Kexath floating island from Zexacerb crashes into Gerzexa; it carries Thacke
 
 ## Great Gerzexa Separation — five continents
 
-Over millions of years, tectonic plate movement separates Gerzexa into two landmasses; the fifth continent is named **Saxazeach**. The original four-continent configuration and maps are historical. Current continents: Cesaxaze (rainforest), Zexacerb (desert and Kexath), Gerzexa (grasslands), Vexasex (enormous swamps, shallow seas and wetlands; [Fexach forests](vexasex-wetlands.md)), Saxazeach (dense forests of evolved Tendril Trees, T-029 Rexazeth). Zaxasax splits into a population on each of Gerzexa and Saxazeach. No new map or exact boundaries are established. See [Great Gerzexa Separation](great-gerzexa-separation.md) and [Saxazeach](saxazeach-forests.md).
+Over millions of years, tectonic plate movement separates Gerzexa into two landmasses; the fifth continent is named **Saxazeach**. The original four-continent configuration and maps are historical. Continents before Jurazaxith formed: Cesaxaze (rainforest), Zexacerb (desert and Kexath), Gerzexa (grasslands), Vexasex (enormous swamps, shallow seas and wetlands; [Fexach forests](vexasex-wetlands.md)), Saxazeach (dense forests of evolved Tendril Trees, T-029 Rexazeth). Zaxasax splits into a population on each of Gerzexa and Saxazeach. No new map or exact boundaries are established. See [Great Gerzexa Separation](great-gerzexa-separation.md) and [Saxazeach](saxazeach-forests.md).
 
 ## Vexasex — flooded habitats (v0.8)
 
 Archer confirmed the combination of enormous swamps, shallow seas and wetlands. [Fexach](p-008-fexach.md) trees create extensive submerged root habitats; [Aexazenaraptor](t-030-aexazenaraptor.md) feeds on decaying material in this aquatic ecosystem. No new continental boundaries or world map are finalized.
+
+## Continental reunion — Jurazaxith (v0.9)
+
+All five continental landmasses (Cesaxaze, Zexacerb, Gerzexa, Saxazeach and Vexasex) connect into one supercontinent called **Jurazaxith**. The age of separate main continents is now historical. Their ecosystems begin merging into new biomes. The first is **Nexazenak**, integrating Cesaxaze's rainforest with Kexath's floating jungles through Berzexa–Vezadonithax root–vine symbiosis. There is no finalized supercontinent map, exact former-continent orientation, climate model, new biome other than Nexazenak, or confirmed newly migrated species. See [Jurazaxith](jurazaxith-supercontinent.md) and [Nexazenak](nexazenak-biome.md).

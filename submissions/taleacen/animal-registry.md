@@ -1,12 +1,12 @@
 # Taleacen — Animal registry and evolutionary lineages
 
-**Checkpoint:** 2026-12-21 | v0.8  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
-Earlier entries T-001–T-008 are recovered baseline; T-009–T-030 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
+Earlier entries T-001–T-008 are recovered baseline; T-009–T-033 are the subsequent developed entries. The lineage column names a direct ancestor or branch, not prey. “Independent” means a separate branch ultimately related to ancient Theracksen, not unrelated origin of life.
 
 | ID | Name | Ancestor / lineage | Diet and core traits |
 |---|---|---|---|
@@ -40,6 +40,9 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-030 are the subs
 | T-028 | The Tendril Tree | The Tendril Plant | Gerzexa, 10-ft integrated plant–animal tree, long tendrils tipped with crocodile-like jaws and toothed petals; hunts any animal within reach it can capture. |
 | T-029 | Rexazeth | The Tendril Tree | Saxazeach forest-forming 30-ft tree symbiont; hanging vine-like tendrils retain hybrid jaws and petals; luminous prey attraction, flower camouflage, entanglement and vibration sensitivity. |
 | T-030 | Aexazenaraptor | Vezaraptor | Vexasex, one-foot armored aquatic detritivore; translucent plates, glowing organs, four fins and multidirectional jet propulsion; two suction tubes with four hooked tendrils and a circular inner opening per tube. See [full record](t-030-aexazenaraptor.md). |
+| T-031 | Beckazax | Kethrak | Vexasex, 3-ft six-legged amphibious crocodile-like pack predator; two jaw sets (outer crushing jaws, one extendable inner pair); thick scales, color-changing camouflage and bioluminescent signals. Hunts Aexazenaraptor. [Full record](t-031-beckazax.md). |
+| T-032 | Xecadon | Beckazax | Vexasex, 5-ft canopy-diving pack predator; four climbing legs, two grasping arms, flattened prehensile tail, narrower outer jaws, extended inner jaws and hooked teeth; transparent retractable scales; luminous camouflage, disorienting flashes and independently evolved sophisticated visual language. Sapience undecided. [Full record](t-032-xecadon.md). |
+| T-033 | Nexadonaraptor | Aexazenaraptor | Vexasex, 2-ft flying omnivore; two membrane wings, two grasping limbs and directional aerial jets; hollow flexible overlapping transparent retractable armor, glowing organs; two specialized suction tubes with four feeding tendrils each bearing miniature crocodile-like jaws. [Full record](t-033-nexadonaraptor.md). |
 
 ### Evolutionary lineage map
 
@@ -47,15 +50,16 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-030 are the subs
 - Sea Glider → Freezes → Hackadac → Sekexaze, Bexadac and Bexadon.
 - Freezes → Ceraxach (working ancestry; explicitly not Sky Glider), and independently Freezes → Daxezes.
 - Theracksen → Kethrak → Raxacer → Glacirax, Xevasge and Beckathax; Beckathax → Thackesadon.
+- Theracksen → Kethrak → Beckazax → Xecadon (independent visual-language branch from Beckathax/Thackesadon).
 - Independent branch → Xezaxch → Sevezax.
 - Independent branch → Zevabix → Juraxaze.
 - Other independent branches → Vexazas, Rexadon, Vezaraptor, Heraxaze.
 - Vezaraptor → The Living Slime → The Tendril Plant → The Tendril Tree → Rexazeth.
-- Vezaraptor → Aexazenaraptor (separate aquatic detritivore branch).
+- Vezaraptor → Aexazenaraptor (aquatic detritivore) → Nexadonaraptor (aerial omnivore), separate from the Living Slime branch.
 - Terror Squid branch remains an earlier exploratory concept; exact intervening ancestry not decided.
 - P-002 Slime Moss → P-004 Cevazax.
 
-### Major biological innovations through v0.8
+### Major biological innovations through v0.9
 
 - Symbiotic insulating Slime Moss evolving alongside native scavengers.
 - Convergent powered flight: Sevezax develops membranous wings independently of Sky Gliders; Heraxaze independently evolves air-filtering propulsion pockets.
@@ -70,6 +74,10 @@ Earlier entries T-001–T-008 are recovered baseline; T-009–T-030 are the subs
 - Cexazach and the Living Slime lineage form an integrated animal–plant symbiosis; T-026 extends predatory tendrils beyond the host. Bexadon evolves toxin-neutralizing digestion. T-028 evolves into a tree-like 10-ft predator; T-029 evolves into a 30-ft vine-bearing forest organism on Saxazeach. See [Gerzexa](gerzexa-grasslands.md).
 
 - Aexazenaraptor evolves translucent armor, four fins, multiple directional water-jet openings, and Archer's original twin suction tube feeding apparatus with exactly four hooked tendrils in each tube, adapted to processing decaying organic matter in Vexasex.
+
+- Beckazax develops nested extendable jaws and six-leg amphibious pack hunting; Xecadon specializes for canopy diving, evolves a dual-purpose tail and develops a second independent sophisticated visual-language lineage.
+- Nexadonaraptor combines powered membranous flight with directional aerial jet propulsion and evolves eight jaw-tipped feeding tendrils within two differentiated suction tubes.
+- Entries record origin habitats and evolutionary history, not confirmed survival or distribution after all five continents reunite into [Jurazaxith](jurazaxith-supercontinent.md).
 
 See [Tendril Tree](t-028-tendril-tree.md), [Rexazeth](t-029-rexazeth.md) and [Saxazeach](saxazeach-forests.md).
 

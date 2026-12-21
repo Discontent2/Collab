@@ -1,10 +1,10 @@
 # T-024 Thackesadon — Taleacen's first sapient species
 
-**Checkpoint:** 2026-12-21 | v0.8  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
 ## Confirmed species record
 
@@ -49,6 +49,10 @@ Zaxasax divides into two populations when tectonics separate Gerzexa from Saxaze
 ## Confirmed v0.8
 
 The Saxazeach Zaxasax develop the Eye of the Night religious mythology and spherical [Xexanatine temples](xexanatine-temples.md). Their distinct beliefs and customs, the symbolic realm and [Defaxath](defaxath.md), the first designed lunar deity, are recorded in [Eye of the Night](eye-of-the-night.md). No new sapient species or new named tribe is introduced. The Gerzexa population's exact religious customs remain undefined.
+
+## v0.9 — New geographic possibility
+
+All five former continents merge as [Jurazaxith](jurazaxith-supercontinent.md); [Nexazenak](nexazenak-biome.md) connects the Kexath canopy and the Cesaxaze rainforest with living bridges. These developments could enable wider movement and intertribal contact. No specific encounters, cultural changes, settlements, or another sapient species are established. The independent visual language of [Xecadon](t-032-xecadon.md) does not establish sapience.
 
 ## Pending decisions
 

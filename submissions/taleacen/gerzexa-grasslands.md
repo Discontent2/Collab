@@ -1,12 +1,12 @@
 # Gerzexa — The Great Grasslands
 
-**Checkpoint:** 2026-12-20 | v0.7  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
-Gerzexa is Taleacen's third continent. Archer confirmed expansive grasslands as its dominant ecosystem. Exact climate, geography, seasons and continent boundaries remain undefined.
+Gerzexa was Taleacen's third original continent before Jurazaxith. Archer confirmed expansive grasslands as its dominant ecosystem. Exact climate, geography, seasons and continent boundaries remain undefined.
 
 ## P-007 Cexazach (Luminous Spore Grass)
 
@@ -29,3 +29,7 @@ One floating Kexath island from Zexacerb later crashes on Gerzexa, bringing the 
 The Tendril Plant gives rise to T-028 The Tendril Tree, ten feet tall, with hybrid jaws at the ends of tendrils. Gerzexa later splits through tectonic motion over millions of years, creating [Saxazeach](saxazeach-forests.md), where T-029 Rexazeth forms forests. Zaxasax is divided between the continents. Distribution of specific ancestral species following separation is not yet defined. See [Great Gerzexa Separation](great-gerzexa-separation.md).
 
 Illustration: `Gerzexa's luminous spore grass.png`.
+
+## v0.9 — Continental reunion
+
+Gerzexa joins the four other formerly separate main continents in [Jurazaxith](jurazaxith-supercontinent.md). Its later ecosystem distribution and interactions await Archer's decisions.

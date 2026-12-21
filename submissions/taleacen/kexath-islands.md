@@ -1,10 +1,10 @@
 # Kexath Islands — Floating jungles of Zexacerb
 
-**Checkpoint:** 2026-12-20 | v0.7  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.7 checkpoint](checkpoint-v0.7-saxazeach-rexazeth.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
 Archer's concept: floating islands covered in jungle over the Zexacerb desert, supported by air coming up from the ground. The region is named **Kexath Islands**. Two atlas illustrations have been created. Porous lightweight rock, underground vents, hanging roots, waterfalls, nutrient-carrying currents and mist are assistant-proposed environmental designs. The actual geological lift mechanism has not been scientifically quantified; this is speculative worldbuilding.
 
@@ -16,7 +16,7 @@ Archer's concept: floating islands covered in jungle over the Zexacerb desert, s
 
 **Confirmed food chain:** Vezadonithax → Daxezes → Beckathax. Potential decomposers of discarded fruit remains are still to be invented.
 
-The earlier suggested burrowing desert scavenger was never designed; T-022 is now assigned to Daxezes. T-024 is now assigned to Thackesadon. T-025 and T-026 now belong to the Gerzexa symbiont lineage; T-027 is Bexadon; T-028 and T-029 are additional symbiont descendants. Next new animal T-030 and plant P-008.
+The earlier suggested burrowing desert scavenger was never designed; T-022 is now assigned to Daxezes. T-024 is now assigned to Thackesadon. T-025 and T-026 now belong to the Gerzexa symbiont lineage; T-027 is Bexadon; T-028 and T-029 are additional symbiont descendants. Those were the v0.7 assignments; see the current [animal registry](animal-registry.md) and [plant registry](plant-registry.md) for later species.
 
 ## Dawn of the Tribal Age
 
@@ -39,3 +39,7 @@ The earlier suggested burrowing desert scavenger was never designed; T-022 is no
 - `First Heraxaze Rider Over Bixabaxe.png`
 
 See [v0.6 illustration manifest](illustration-manifest-v0.6.md), [v0.5 illustration manifest](illustration-manifest-v0.5.md), [v0.4 illustration manifest](illustration-manifest-v0.4.md) and [v0.3 historical manifest](illustration-manifest-v0.3.md).
+
+## v0.9 — Nexazenak and Jurazaxith
+
+After all five continents reunite into [Jurazaxith](jurazaxith-supercontinent.md), the Kexath floating jungles begin merging with the Cesaxaze rainforest in the new biome [Nexazenak](nexazenak-biome.md). Vezadonithax develops enormous downward-hanging roots; Berzexa develops upward-reaching vines. Their living bridges intertwine, exchanging water and nutrients and potentially allowing land-dwelling species to climb onto the islands. Archer retains both original plant names/IDs. No specific migration or new tribal contact is established. The effect of the connections on lift and island movement remains open.

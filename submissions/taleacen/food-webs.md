@@ -1,12 +1,12 @@
 # Taleacen — Food webs and ecological relationships
 
-**Checkpoint:** 2026-12-21 | v0.8  
+**Checkpoint:** 2026-12-21 | v0.9  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.8 checkpoint](checkpoint-v0.8-eye-of-night-vexasex.md)
+[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
 
-Arrows mean food/resource → consumer, not ancestry.
+Arrows mean food/resource → consumer, not ancestry. Regional chains record established relationships before Jurazaxith and are not an assertion of current geographic ranges.
 
 **Cesaxaze canopy:** Berzexa → Ceraxach → Xazino (working chain).
 
@@ -26,8 +26,10 @@ Arrows mean food/resource → consumer, not ancestry.
 
 **Saxazeach:** animals within reach → Rexazeth (T-029); luminous mouths attract, vines entangle, flower camouflage and vibration sensing aid hunting. No particular native prey or Thackesadon predation confirmed. Post-separation food web remains to be developed.
 
-**Vexasex:** decaying organic matter → [T-030 Aexazenaraptor](t-030-aexazenaraptor.md). [P-008 Fexach](p-008-fexach.md) submerged roots provide habitat; tree debris is a plausible organic-matter source, not an exclusive confirmed diet. No new predator or other specific food-web link is assigned. See [Vexasex](vexasex-wetlands.md).
+**Vexasex:** decaying organic matter → [T-030 Aexazenaraptor](t-030-aexazenaraptor.md). [P-008 Fexach](p-008-fexach.md) submerged roots provide habitat; tree debris is a plausible organic-matter source, not an exclusive confirmed diet. Confirmed v0.9 chain: decaying organic matter → Aexazenaraptor → [T-031 Beckazax](t-031-beckazax.md). [T-032 Xecadon](t-032-xecadon.md) dives from Fexach canopy to capture aquatic prey (specific named prey not separately confirmed). Plant and small animal matter → [T-033 Nexadonaraptor](t-033-nexadonaraptor.md), with the exact food species unspecified. See [Vexasex](vexasex-wetlands.md).
 
 **Bixabaxe:** Thackesadon feeds and raises Heraxaze from eggs in exchange for riding; type of food supplied and further uses are not specified. Zaxasax's diet and new Fallen Island food web remain undefined.
 
 **Zexacha:** Cavatherm branches into herbivore and carnivore lineages; exact lunar food web not yet specified. Do not assume a predator-prey link solely from ancestry.
+
+**Nexazenak (Jurazaxith):** Berzexa ↔ Vezadonithax (mutual water/nutrient exchange through interconnected vines and roots, not feeding predation). Their living bridges establish physical connectivity between the Cesaxaze and Kexath ecosystems. No specific new animal migration, prey link or food web has been confirmed solely because of the merger. See [Nexazenak](nexazenak-biome.md).
