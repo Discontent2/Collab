@@ -1,13 +1,20 @@
 # Taleacen — Ecosystem and Evolution Archive
 
 **Project:** Archer's ideas / Taleacen  
-**Latest checkpoint:** 2026-12-21 | Version 0.9  
+**Latest checkpoint:** 2026-12-21 | Version 0.10  
 **Intake status:** Independent worldbuilding submission, not Meridian Prime canon.  
 **Creative authority:** Archer invents and approves the plants, animals, and planetary features. Assistant suggestions are provisional unless accepted.
 
 ## Latest checkpoint and navigation
 
-- **[v0.9 — The Age of Jurazaxith](checkpoint-v0.9-jurazaxith-nexazenak.md)** — latest checkpoint, December 21, 2026. T-031 Beckazax, T-032 Xecadon, T-033 Nexadonaraptor, the supercontinent Jurazaxith and its first merged biome Nexazenak. T-001–T-033 (all named), P-001–P-008, L-001–L-004; one supercontinent comprising five former continents, two named tribes, one designed lunar deity. Resume exploring the merged biomes.
+- **[v0.10 — The Age of Gigantism](checkpoint-v0.10-age-of-gigantism.md)** — latest checkpoint, December 21, 2026. T-034 Zevachadon, atmospheric oxygen rises to 50%, T-035 Xecadonaraptor becomes a second independently evolved sapient species. T-001–T-035 (all named), P-001–P-008, L-001–L-004; one supercontinent, two confirmed sapient species, two named tribes, one designed lunar deity. Resume designing the Xecadonaraptor civilization.
+  - [T-034 Zevachadon — giant sap feeder](t-034-zevachadon.md)
+  - [Age of Gigantism — atmosphere and ecological transition](age-of-gigantism.md)
+  - [T-035 Xecadonaraptor — giant gliding sapient predator](t-035-xecadonaraptor.md)
+  - [Xecadonaraptor civilization — independent sapient lineage](xecadonaraptor-civilization.md)
+  - [v0.10 illustration manifest](illustration-manifest-v0.10.md)
+  - [Animal registry](animal-registry.md) · [Plant registry](plant-registry.md) · [Food webs](food-webs.md) · [Planetary geography](planetary-geography.md)
+- **[v0.9 — The Age of Jurazaxith](checkpoint-v0.9-jurazaxith-nexazenak.md)** — historical checkpoint, December 21, 2026. T-031 Beckazax, T-032 Xecadon, T-033 Nexadonaraptor, the supercontinent Jurazaxith and its first merged biome Nexazenak. T-001–T-033 (all named), P-001–P-008, L-001–L-004; one supercontinent comprising five former continents, two named tribes, one designed lunar deity. This predates Zevachadon, the oxygen rise and Xecadonaraptor.
   - [T-031 Beckazax](t-031-beckazax.md)
   - [T-032 Xecadon](t-032-xecadon.md)
   - [T-033 Nexadonaraptor](t-033-nexadonaraptor.md)

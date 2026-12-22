@@ -1,10 +1,10 @@
 # T-024 Thackesadon — Taleacen's first sapient species
 
-**Checkpoint:** 2026-12-21 | v0.9  
+**Checkpoint:** 2026-12-21 | v0.10  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
+[Taleacen index](README.md) · [v0.10 checkpoint](checkpoint-v0.10-age-of-gigantism.md)
 
 ## Confirmed species record
 
@@ -52,7 +52,11 @@ The Saxazeach Zaxasax develop the Eye of the Night religious mythology and spher
 
 ## v0.9 — New geographic possibility
 
-All five former continents merge as [Jurazaxith](jurazaxith-supercontinent.md); [Nexazenak](nexazenak-biome.md) connects the Kexath canopy and the Cesaxaze rainforest with living bridges. These developments could enable wider movement and intertribal contact. No specific encounters, cultural changes, settlements, or another sapient species are established. The independent visual language of [Xecadon](t-032-xecadon.md) does not establish sapience.
+All five former continents merge as [Jurazaxith](jurazaxith-supercontinent.md); [Nexazenak](nexazenak-biome.md) connects the Kexath canopy and the Cesaxaze rainforest with living bridges. These developments could enable wider movement and intertribal contact. At the v0.9 checkpoint, no specific encounters, cultural changes, settlements, or another sapient species had been established. The independent visual language of [Xecadon](t-032-xecadon.md) does not establish sapience.
+
+## v0.10 — A second sapient species
+
+[T-035 Xecadonaraptor](t-035-xecadonaraptor.md) evolves independently from Xecadon (Beckazax branch), develops abstract visual language, sound communication and intergenerational teaching, and becomes Taleacen's second confirmed sapient species. Both lineages share earlier Kethrak ancestry. Thackesadon remains the first. No encounter, shared culture or specific relationship between them is yet established. The two named tribes remain Thackesadon tribes. See [Xecadonaraptor civilization](xecadonaraptor-civilization.md).
 
 ## Pending decisions
 

@@ -1,10 +1,10 @@
 # Taleacen — Food webs and ecological relationships
 
-**Checkpoint:** 2026-12-21 | v0.9  
+**Checkpoint:** 2026-12-21 | v0.10  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
+[Taleacen index](README.md) · [v0.10 checkpoint](checkpoint-v0.10-age-of-gigantism.md)
 
 Arrows mean food/resource → consumer, not ancestry. Regional chains record established relationships before Jurazaxith and are not an assertion of current geographic ranges.
 
@@ -32,4 +32,6 @@ Arrows mean food/resource → consumer, not ancestry. Regional chains record est
 
 **Zexacha:** Cavatherm branches into herbivore and carnivore lineages; exact lunar food web not yet specified. Do not assume a predator-prey link solely from ancestry.
 
-**Nexazenak (Jurazaxith):** Berzexa ↔ Vezadonithax (mutual water/nutrient exchange through interconnected vines and roots, not feeding predation). Their living bridges establish physical connectivity between the Cesaxaze and Kexath ecosystems. No specific new animal migration, prey link or food web has been confirmed solely because of the merger. See [Nexazenak](nexazenak-biome.md).
+**Nexazenak (Jurazaxith):** Berzexa ↔ Vezadonithax (mutual water/nutrient exchange through interconnected vines and roots, not feeding predation). Their living bridges establish physical connectivity between the Cesaxaze and Kexath ecosystems. T-034 Zevachadon feeds on the abundant sap of both trees and lays eggs in sap-filled chambers. Confirmed resource link: Berzexa sap + Vezadonithax sap → [Zevachadon](t-034-zevachadon.md). Other specific migrations or food links remain unconfirmed. See [Nexazenak](nexazenak-biome.md).
+
+**Age of Gigantism:** [T-035 Xecadonaraptor](t-035-xecadonaraptor.md) evolves from Xecadon as a giant gliding, pack-hunting carnivore and second sapient species; no specific new prey or confirmed migration into Nexazenak is established. Rising oxygen (50%) drives a fictional general trend toward larger life; named feeding relationships are not automatically changed. See [Age of Gigantism](age-of-gigantism.md).

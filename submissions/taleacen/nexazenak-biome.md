@@ -1,10 +1,10 @@
 # Nexazenak — Interconnected Luminous Jungle
 
-**Checkpoint:** 2026-12-21 | v0.9  
+**Checkpoint:** 2026-12-21 | v0.10  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and incidental artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
+[Taleacen index](README.md) · [v0.10 checkpoint](checkpoint-v0.10-age-of-gigantism.md)
 
 **Name:** Nexazenak, selected by Archer. **Setting:** Jurazaxith after the reunion of the five continents. **Origin:** merging of the original Cesaxaze rainforest with the floating Kexath jungles of Zexacerb.
 
@@ -24,7 +24,11 @@ These are further adaptations of two existing plant species, not the naming of n
 2. Connecting layer: intertwined roots and vines link treetops with floating islands, permitting possible traversal by non-flying animals.
 3. Lower jungle: Berzexa rainforest, with its existing Cevazax colonies and freshwater pools.
 
-Original Kexath and Cesaxaze inhabitants may encounter one another, and the bridges could enable migration of land-dwelling species. Flying forms may transfer seeds and spores. These are potential consequences, not new confirmed feeding links, cross-species colonization or tribal encounters. Exact lift mechanism effects, bridge strength, physiology, island heights, landscape area and boundaries remain unestablished.
+Original Kexath and Cesaxaze inhabitants may encounter one another, and the bridges could enable migration of land-dwelling species. Flying forms may transfer seeds and spores. These are potential consequences, not automatically confirmed migrations or tribal encounters. A new confirmed feeding relationship follows below. Exact lift mechanism effects, bridge strength, physiology, island heights, landscape area and boundaries remain unestablished.
+
+## v0.10 — Zevachadon
+
+[T-034 Zevachadon](t-034-zevachadon.md), a 5-ft descendant of Zevabix, feeds on the plentiful sap of both Berzexa and Vezadonithax. It flies using four powered wings and two protective covers, climbs on four legs with two grasping arms, cuts leaves and bark using three hooked tendrils inside each of its three suction tubes, and lays eggs inside sap-filled tree chambers. Specific population distribution, plant impacts and new predators remain undefined. The subsequent [Age of Gigantism](age-of-gigantism.md) introduces 50% oxygen; no new size of either tree or later Zevachadon form is established.
 
 Art: `Nexazenak's Bioluminescent Rootways.png`. The landscape shows luminous floating forests connected by living rootways over a glowing rainforest under three moons and the planetary ring. Generated colors, foliage, local geometry and exact scale are visual interpretations.
 

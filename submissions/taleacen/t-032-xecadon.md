@@ -1,10 +1,10 @@
 # T-032 Xecadon — Canopy diving pack predator
 
-**Checkpoint:** 2026-12-21 | v0.9  
+**Checkpoint:** 2026-12-21 | v0.10  
 **Project:** Archer's ideas / Taleacen (independent worldbuilding, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and incidental artwork details remain revisable.
 
-[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
+[Taleacen index](README.md) · [v0.10 checkpoint](checkpoint-v0.10-age-of-gigantism.md)
 
 | Trait | Confirmed design |
 |---|---|
@@ -31,3 +31,7 @@ Over millions of years, a Beckazax branch evolves to stay in the Fexach canopy, 
 Archer chose all four light-based adaptations: more complex communication patterns; imitation of Fexach luminous growths for camouflage; rapid flashes to confuse aquatic prey; sophisticated visual language. This arose in the Beckazax branch independently of the Raxacer → Beckathax → Thackesadon lineage, despite both descending ultimately from Kethrak. The precise vocabulary, signal placement, grammar, intelligence level and sapience are undecided. Do not equate developed visual language with automatically confirmed sapience.
 
 Art: `Xecadon: Luminous Pack Ambush.png`. Exact colors, visible scales, webbing and prey depiction remain illustrative. Use the text record for the four legs plus two arms, both jaw sets and body length. See [Beckazax](t-031-beckazax.md), [Vexasex](vexasex-wetlands.md), [v0.9 manifest](illustration-manifest-v0.9.md).
+
+## Descendant established in v0.10
+
+[T-035 Xecadonaraptor](t-035-xecadonaraptor.md) evolves in the Age of Gigantism, reaches 15 ft, develops gliding membranes and becomes the second confirmed sapient species on Taleacen. The ancestral five-foot Xecadon retains its own identity and record; its sapience remains undecided. See [Xecadonaraptor civilization](xecadonaraptor-civilization.md).

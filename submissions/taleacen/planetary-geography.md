@@ -1,10 +1,10 @@
 # Taleacen — Planetary geography and climate
 
-**Checkpoint:** 2026-12-21 | v0.9  
+**Checkpoint:** 2026-12-21 | v0.10  
 **Project:** Archer's ideas / Taleacen (independent setting, not Meridian Prime canon)  
 **Creative authority:** Archer; assistant proposals and illustration details remain provisional.
 
-[Taleacen index](README.md) · [v0.9 checkpoint](checkpoint-v0.9-jurazaxith-nexazenak.md)
+[Taleacen index](README.md) · [v0.10 checkpoint](checkpoint-v0.10-age-of-gigantism.md)
 
 ## Pre-thaw setting and astronomy
 
@@ -50,4 +50,8 @@ Archer confirmed the combination of enormous swamps, shallow seas and wetlands. 
 
 ## Continental reunion — Jurazaxith (v0.9)
 
-All five continental landmasses (Cesaxaze, Zexacerb, Gerzexa, Saxazeach and Vexasex) connect into one supercontinent called **Jurazaxith**. The age of separate main continents is now historical. Their ecosystems begin merging into new biomes. The first is **Nexazenak**, integrating Cesaxaze's rainforest with Kexath's floating jungles through Berzexa–Vezadonithax root–vine symbiosis. There is no finalized supercontinent map, exact former-continent orientation, climate model, new biome other than Nexazenak, or confirmed newly migrated species. See [Jurazaxith](jurazaxith-supercontinent.md) and [Nexazenak](nexazenak-biome.md).
+All five continental landmasses (Cesaxaze, Zexacerb, Gerzexa, Saxazeach and Vexasex) connect into one supercontinent called **Jurazaxith**. The age of separate main continents is now historical. Their ecosystems begin merging into new biomes. The first is **Nexazenak**, integrating Cesaxaze's rainforest with Kexath's floating jungles through Berzexa–Vezadonithax root–vine symbiosis. There is no finalized supercontinent map, exact former-continent orientation, climate model, new biome other than Nexazenak, or detailed migration routes. Zevachadon develops in Nexazenak, feeding on both tree species; other specific migrations remain open. See [Jurazaxith](jurazaxith-supercontinent.md) and [Nexazenak](nexazenak-biome.md).
+
+## Age of Gigantism (v0.10)
+
+After Jurazaxith forms and Zevachadon evolves, Archer establishes rising atmospheric oxygen reaching **50%**, driving a fictional evolutionary trend toward larger life. Exact pressure, timeline, atmospheric mechanism and environmental consequences are unspecified. Xecadonaraptor reaches 15 ft and becomes a second sapient species. Jurazaxith remains the current supercontinent; the three moons and planetary ring remain unchanged. See [Age of Gigantism](age-of-gigantism.md).
